@@ -74,11 +74,20 @@ def mock_import_bigframes(is_replay_mode):
 
 @pytest.fixture
 def mock_generate_multimodal_dataset_display_name():
-    with mock.patch.object(
+  with mock.patch.object(
         _datasets_utils, "generate_multimodal_dataset_display_name"
     ) as mock_generate:
-        mock_generate.return_value = "test-generated-name"
-        yield mock_generate
+    mock_generate.return_value = "test-generated-name"
+    yield mock_generate
+
+
+@pytest.fixture
+def mock_get_batch_job_unique_name():
+  with mock.patch.object(
+      _datasets_utils, "get_batch_job_unique_name"
+  ) as mock_unique_name:
+    mock_unique_name.return_value = "12345678901234_abcde"
+    yield mock_unique_name
 
 
 def test_create_dataset(client):
