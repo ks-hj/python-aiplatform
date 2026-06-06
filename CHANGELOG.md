@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.156.1](https://github.com/googleapis/python-aiplatform/compare/v1.156.0...v1.156.1) (2026-06-06)
+
+
+### Bug Fixes
+
+* Remove authorization handling from ADK preview template ([cb12436](https://github.com/googleapis/python-aiplatform/commit/cb12436e2fe41fb46640d62730795c34b0f0da4f))
+* Verify dedicated endpoint predict_async TLS against the certifi CA bundle ([3b3471a](https://github.com/googleapis/python-aiplatform/commit/3b3471a2dd5d9b8aeb9f9c2dce707633367ec7a6))
+
 ## [1.156.0](https://github.com/googleapis/python-aiplatform/compare/v1.155.0...v1.156.0) (2026-06-03)
 
 
